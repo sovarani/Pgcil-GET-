@@ -1,0 +1,221 @@
+# CIRCUIT BREAKER – SUBSTATION STUDY
+
+## 1. Definition
+
+A Circuit Breaker (CB) is an electrical switching and protective device capable of making, carrying and interrupting current under specified normal and abnormal operating conditions.
+
+Its primary purpose is to disconnect faulty sections of an electrical power system.
+
+## 2. Main Functions
+
+1. Carry normal load current.
+2. Switch electrical circuits.
+3. Interrupt fault current.
+4. Protect electrical equipment.
+5. Isolate faulty circuits after a protection operation.
+
+## 3. Working Principle
+
+### Step 1: Normal Operation
+
+The circuit breaker's main contacts remain closed and carry load current.
+
+### Step 2: Fault Occurrence
+
+A short circuit or earth fault occurs.
+
+### Step 3: CT Measurement
+
+The current transformer provides current information to the protection relay.
+
+### Step 4: Relay Operation
+
+The protection relay identifies the fault and issues a trip command.
+
+### Step 5: Trip Coil Operation
+
+The DC control supply energizes the trip coil.
+
+### Step 6: Contact Separation
+
+The breaker mechanism separates the moving and fixed contacts.
+
+### Step 7: Arc Extinction
+
+An arc forms when contacts separate under current. The breaker extinguishes this arc using its designed interrupting medium.
+
+### Step 8: Fault Isolation
+
+The faulty circuit is disconnected from the energized system.
+
+## 4. Main Circuit Breaker Components
+
+| Component | Function |
+|---|---|
+| Fixed Contact | Stationary main contact |
+| Moving Contact | Separates or joins the main circuit |
+| Arc Extinguishing Chamber | Extinguishes the electrical arc |
+| Trip Coil | Initiates opening |
+| Closing Coil | Initiates closing |
+| Operating Mechanism | Provides mechanical movement |
+| Spring Charging Motor | Charges operating spring |
+| Auxiliary Contacts | Provide position and control signals |
+| DC Supply | Provides control power |
+
+## 5. Types of Circuit Breakers
+
+| Type | Arc Extinguishing Medium |
+|---|---|
+| Oil Circuit Breaker | Insulating oil |
+| Air Blast Circuit Breaker | Compressed air |
+| Vacuum Circuit Breaker | Vacuum |
+| SF6 Circuit Breaker | Sulphur hexafluoride gas |
+
+SF6 technology has been widely used in high-voltage transmission substations.
+
+The exact breaker technology installed in a particular bay should be confirmed from its equipment nameplate and manual.
+
+## 6. Trip Coil
+
+The trip coil is an electromagnetic operating coil.
+
+When it receives a trip command:
+
+1. DC supply energizes the coil.
+2. The electromagnetic mechanism operates.
+3. The breaker opening mechanism is released.
+4. Main contacts separate.
+5. The circuit breaker opens.
+
+EHV breakers may have two independent trip coils:
+
+- Trip Coil 1 (TC1)
+- Trip Coil 2 (TC2)
+
+These provide redundant tripping arrangements according to the breaker design.
+
+## 7. Closing Coil
+
+The closing coil operates the closing mechanism.
+
+When a valid close command is received:
+
+1. Closing circuit is energized.
+2. Closing coil operates.
+3. Closing mechanism releases stored mechanical energy.
+4. Moving contacts close.
+5. Circuit breaker reaches its closed position.
+
+## 8. Spring Charging Motor
+
+The spring charging motor charges the operating spring.
+
+Working:
+
+1. Motor receives supply.
+2. Motor rotates the charging mechanism.
+3. Closing spring gets charged.
+4. Limit switch detects the charged position.
+5. Motor stops automatically.
+
+The motor stores mechanical energy; it does not directly close the breaker.
+
+## 9. Auxiliary Contacts – 52a and 52b
+
+ANSI device number 52 represents an AC circuit breaker.
+
+| CB Position | 52a | 52b |
+|---|---|---|
+| Closed | Closed | Open |
+| Open | Open | Closed |
+
+52a follows the closed position.
+
+52b follows the open position.
+
+These contacts are used for:
+
+- Breaker position indication.
+- Interlocking.
+- Protection circuits.
+- SCADA indication.
+- Alarm and control circuits.
+
+## 10. Anti-Pumping Relay
+
+The anti-pumping relay prevents repeated closing operations when a closing command remains present while a trip condition occurs.
+
+Example:
+
+1. Operator gives a close command.
+2. CB closes.
+3. Fault remains present.
+4. Protection relay issues a trip command.
+5. CB opens.
+6. Anti-pumping prevents repeated closing attempts due to the persistent close command.
+
+## 11. Trip Circuit Supervision (TCS)
+
+Trip Circuit Supervision monitors the health and continuity of the trip circuit under designed supervision conditions.
+
+It can help detect:
+
+- Trip supply failure.
+- Blown fuse or control MCB.
+- Broken wiring.
+- Trip coil circuit discontinuity.
+
+## 12. Circuit Breaker vs Isolator
+
+| Circuit Breaker | Isolator |
+|---|---|
+| Can interrupt specified load current | Not designed to interrupt load current |
+| Can interrupt specified fault current | Cannot interrupt fault current |
+| Has an arc-extinguishing system | Normally has no fault-current interruption system |
+| Can be operated by protection systems | Operated under controlled switching procedures |
+| Provides switching and protection | Provides isolation |
+
+An isolator is normally operated only after the associated circuit breaker has interrupted current, following the approved switching procedure.
+
+## 13. Important Circuit Breaker Ratings
+
+| Parameter | Meaning |
+|---|---|
+| Rated Voltage | Specified operating voltage |
+| Rated Current | Continuous current carrying capacity |
+| Breaking Current | Fault current interruption capability |
+| Making Current | Ability to close onto a fault |
+| Short-Time Withstand Current | Current withstand capability for a specified time |
+| Operating Time | Time required for a specified operation |
+| TRV | Transient Recovery Voltage |
+
+## 14. Practical Learning Checklist
+
+Observe the following only with authorized personnel:
+
+- Trip Coil 1 and Trip Coil 2.
+- Closing Coil.
+- Spring Charging Motor.
+- Spring Charged Indication.
+- 52a and 52b auxiliary contacts.
+- Anti-Pumping Relay.
+- Trip Circuit Supervision Relay.
+- DC Control Supply.
+- Local/Remote Selector.
+- Open and Close Indication Lamps.
+
+## 15. Important Viva Questions
+
+1. What is a circuit breaker?
+2. Why is a circuit breaker required?
+3. What is arc formation?
+4. What is arc extinction?
+5. What is an SF6 circuit breaker?
+6. What is the function of a trip coil?
+7. What is the function of a closing coil?
+8. Why is a spring charging motor used?
+9. What are 52a and 52b contacts?
+10. What is anti-pumping?
+11. What is trip circuit supervision?
+12. What is TRV?
+13. What is the difference between a CB and an isolator?
