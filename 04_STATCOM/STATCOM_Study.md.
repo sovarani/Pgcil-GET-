@@ -1,0 +1,294 @@
+# STATCOM – Rourkela POWERGRID
+
+## 1. Introduction
+
+STATCOM stands for Static Synchronous Compensator.
+
+It is a FACTS (Flexible AC Transmission System) device used for dynamic reactive power compensation and voltage regulation in electrical power systems.
+
+STATCOM controls reactive power exchange with the grid to support bus voltage stability.
+
+### Main Functions
+
+- Reactive power injection.
+- Reactive power absorption.
+- Voltage regulation.
+- Improvement of voltage stability.
+- Dynamic reactive power compensation.
+- Improvement of power system performance.
+
+## 2. Actual STATCOM Station Details
+
+Based on the available Rourkela STATCOM Single Line Diagram:
+
+| Parameter | Value |
+|---|---|
+| Station rating | +300/-550 MVAR |
+| Grid connection | 400 kV |
+| STATCOM AC bus | 35.8 kV |
+| System frequency | 50 Hz |
+| Number of VSC branches | 2 |
+| Number of MSR branches | 2 |
+
+The SLD title identifies the installation as:
+
++300/-550 MVAR STATCOM Station, Rourkela, POWERGRID.
+
+## 3. Main Equipment and Ratings
+
+### VSC-1
+
+- Bay designation: H11
+- Equipment: Voltage Source Converter 1
+- Rating: ±150 MVAR
+
+### VSC-2
+
+- Bay designation: H12
+- Equipment: Voltage Source Converter 2
+- Rating: ±150 MVAR
+
+### MSR-1
+
+- Bay designation: H21
+- Equipment: Mechanically Switched Reactor 1
+- Rating: 125 MVAR
+
+### MSR-2
+
+- Bay designation: H22
+- Equipment: Mechanically Switched Reactor 2
+- Rating: 125 MVAR
+
+### Other Identified Bays
+
+| Bay | Equipment / identification |
+|---|---|
+| H0 | Bus CVT |
+| H01 | Switching bay; detailed function requires verification |
+| H02 | Additional bus-connected equipment; detailed function requires verification |
+
+## 4. STATCOM Capacity Calculation
+
+### Capacitive Reactive Power Injection
+
+VSC-1 = 150 MVAR
+
+VSC-2 = 150 MVAR
+
+Total:
+
+150 + 150 = 300 MVAR
+
+Maximum stated capacitive injection: +300 MVAR.
+
+### Inductive Reactive Power Absorption
+
+VSC-1 = 150 MVAR
+
+VSC-2 = 150 MVAR
+
+MSR-1 = 125 MVAR
+
+MSR-2 = 125 MVAR
+
+Total:
+
+150 + 150 + 125 + 125 = 550 MVAR
+
+Maximum stated inductive absorption: -550 MVAR.
+
+This calculation assumes all listed equipment is available and its individual ratings can be combined.
+
+The positive and negative signs represent opposite reactive-power directions under the station's stated rating convention.
+
+## 5. What is VSC?
+
+VSC stands for Voltage Source Converter.
+
+It is the main power electronic component of the STATCOM.
+
+It uses semiconductor switching devices, particularly IGBTs in conventional VSC technology, to control its AC output voltage.
+
+### Functions
+
+- Controls reactive power exchange.
+- Injects reactive power into the grid.
+- Absorbs reactive power from the grid.
+- Supports voltage regulation.
+- Provides fast dynamic control.
+
+### VSC Operating Conditions
+
+#### Capacitive Mode
+
+When the system requires reactive power, the converter injects reactive power into the grid.
+
+This helps support low bus voltage.
+
+#### Inductive Mode
+
+When the system has excessive reactive power, the converter absorbs reactive power from the grid.
+
+This helps control high bus voltage.
+
+#### Approximately Zero Reactive Power
+
+The converter can operate with approximately zero net reactive power exchange, while still drawing or supplying active power to cover losses.
+
+## 6. What is MSR?
+
+MSR stands for Mechanically Switched Reactor.
+
+A reactor is an inductive device that absorbs reactive power.
+
+### Functions
+
+- Absorbs excess capacitive reactive power.
+- Helps control high bus voltage.
+- Provides additional inductive compensation.
+- Supports overall reactive power management.
+
+### MSR vs VSC
+
+| VSC | MSR |
+|---|---|
+| Voltage Source Converter | Mechanically Switched Reactor |
+| Power electronic equipment | Inductive equipment |
+| Uses semiconductor switching | Uses mechanical switching |
+| Can inject and absorb reactive power | Absorbs reactive power |
+| Fast and controllable | Switched in discrete steps |
+
+## 7. Basic STATCOM Operating Principle
+
+STATCOM controls reactive power by controlling the magnitude and phase of its converter output voltage relative to the grid voltage.
+
+A DC energy-storage section supplies the converter's internal DC link.
+
+The converter synthesizes controlled AC voltage using semiconductor switching.
+
+For an idealized lossless voltage-source converter connected through a coupling reactance:
+
+- Converter voltage greater than grid voltage: capacitive reactive power injection.
+- Converter voltage lower than grid voltage: inductive reactive power absorption.
+- Approximately equal voltage magnitudes and aligned phases: approximately zero reactive power exchange.
+
+The actual control also considers current limits, losses, phase angle and system conditions.
+
+## 8. Main STATCOM Connection Architecture
+
+Simplified functional arrangement:
+
+400 kV POWERGRID network
+
+↓
+
+400 kV switching arrangement
+
+↓
+
+Coupling transformer interface
+
+↓
+
+35.8 kV STATCOM bus
+
+↓
+
+VSC and MSR branches
+
+The above is a functional overview. The actual physical connection and individual transformer winding arrangements must be traced using the original SLD.
+
+## 9. Important Equipment
+
+| Equipment | Function |
+|---|---|
+| VSC | Controls reactive power |
+| IGBT | Power electronic switching device |
+| MSR | Absorbs inductive reactive power |
+| Reactor | Provides inductive reactance |
+| Circuit Breaker | Interrupts current |
+| Isolator | Provides electrical isolation |
+| Earth Switch | Grounds isolated equipment |
+| CT | Measures current |
+| CVT | Measures voltage |
+| Transformer | Provides electrical interface between voltage levels |
+| Busbar | Common electrical connection point |
+| STATCOM Controller | Controls reactive power and voltage regulation |
+
+## 10. Siemens STATCOM HMI
+
+The available photograph shows a Siemens SVC PLUS overview screen.
+
+Identifiable screen labels include:
+
+- Local/Remote
+- Control Mode
+- Q-Mode
+- Gain Adjustment
+- Auto On Sequence
+- Executing Devices
+- General Scan
+- Q SVC Total
+- Frequency
+- Vref
+- MSR-1
+- MSR-2
+- VSC-1
+- VSC-2
+- Active Alarms
+
+### Important HMI Parameters
+
+| Parameter | Meaning |
+|---|---|
+| Q SVC Total | Total STATCOM reactive power |
+| Frequency | System frequency measurement |
+| Vref | Voltage reference |
+| Q-Mode | Reactive power control mode |
+| Gain Adjustment | Controller gain setting |
+| Local/Remote | Control location selection |
+| Active Alarms | Current alarm indications |
+
+The photographed screen shows approximately 0.0 MVAR for total Q SVC at the time of capture. This is a historical snapshot, not a statement of present operating condition.
+
+Alarm details require a clearer alarm-list photograph.
+
+## 11. Important Technical Questions
+
+1. What is STATCOM?
+2. What is the full form of FACTS?
+3. What is the purpose of reactive power compensation?
+4. What is a Voltage Source Converter?
+5. What is an IGBT?
+6. What is a Mechanically Switched Reactor?
+7. What is the difference between VSC and MSR?
+8. Why is STATCOM connected to a lower-voltage bus through a transformer interface?
+9. What is capacitive operation?
+10. What is inductive operation?
+11. Why is voltage regulation important?
+12. What is the role of the STATCOM controller?
+
+## 12. Important Learning Points
+
+- STATCOM is used for dynamic reactive power compensation.
+- VSC controls reactive power exchange.
+- MSR absorbs inductive reactive power.
+- IGBTs are semiconductor switching devices.
+- Reactive power control supports bus voltage stability.
+- The Rourkela SLD identifies a +300/-550 MVAR installation.
+- The STATCOM bus is marked 35.8 kV.
+- Two VSC branches and two MSR branches are identified in the drawing.
+
+## 13. Pending Verification
+
+The following details require additional Siemens drawings or equipment documentation:
+
+- Exact converter topology and internal module arrangement.
+- Complete coupling transformer winding connections.
+- Detailed function of H01 and H02.
+- Exact identification of T1, T2, T3 and F1 in the converter branches.
+- Meaning of the filled triangular symbols.
+- Confirmation of the hollow triangular symbol's connection designation.
+- Detailed protection and control logic.
+- Complete HMI alarm descriptions.
